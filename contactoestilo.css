@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Jersey+10&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+   background-color: aliceblue;
+}
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: rgb(12, 12, 128);
+
+padding: 20px;
+font-family: "Jersey 10", sans-serif;
+}
+header h1{
+    color:black;
+    font-size: 40px;
+    margin: 0;
+    text-shadow: 0 0 5px white, 0 0 10px whitesmoke, 0 0 40px white;
+}
+header nav a{ 
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    padding: 15px;
+}
+header nav a:hover{
+color: goldenrod;
+text-decoration: underline;
+font-size: 28px;
+transition: all 0.3s ease-in-out;
+}
+.Contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.formulario {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario label {
+    font-weight: bold;
+    color: #0c0c80;
+    font-size: 16px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    resize: none;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    border-color: #0c0c80;
+    outline: none;
+    box-shadow: 0 0 5px rgba(12, 12, 128, 0.5);
+}
+
+.formulario button {
+    background-color: #0c0c80;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #1c1cc0;
+}
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+footer {
+  margin-top: auto;
+}
+
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(12, 12, 128);
+    color: antiquewhite;
+    font-size: medium;
+    }
+.fab{
+        margin: 0 10px;
+        color: aliceblue;
+        font-size: 20px;
+    }
+.fab:hover{
+    color: rgb(160, 138, 92);
+    transition: all 0.2s ease-in-out;
+}

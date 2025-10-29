@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Jersey+10&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+   background-color: aliceblue;
+}
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: rgb(12, 12, 128);
+
+padding: 20px;
+font-family: "Jersey 10", sans-serif;
+}
+header h1{
+    color:black;
+    font-size: 40px;
+    margin: 0;
+    text-shadow: 0 0 5px white, 0 0 10px whitesmoke, 0 0 40px white;
+}
+header nav a{ 
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    padding: 15px;
+}
+header nav a:hover{
+color: goldenrod;
+text-decoration: underline;
+font-size: 28px;
+transition: all 0.3s ease-in-out;
+}
+
+
+
+
+.card{
+ border-radius: 20px;
+    margin: 20px;
+   padding: 20px;
+    width: 200px;
+    height: auto;
+    border: 1px solid lightgrey;
+    box-shadow: 2px 2px 4px lightgrey;
+    width: 220px;
+    min-height: 400px; /* Ajustalo según necesites */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.card img{
+width: 100%;
+    height: 200px; /* o 250px si querés más altas */
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-titulo {
+    text-align: center;
+
+}
+.card-description {
+    text-align: center;
+}
+.card-description button {
+    padding: 10px;
+    background-color: cadetblue;
+    cursor: pointer;
+   
+}
+.card-description button a{
+    text-decoration: none;
+    color: white;
+
+}
+
+.card-description button:hover{ 
+    color: antiquewhite;
+    text-decoration: underline;
+    transition: all 0.2s ease-in-out;
+    padding: 10px;
+    background-color: gold;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+/* Hace que las cards se ajusten en diferentes tamaños de pantalla */
+section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.boton-descarga {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: darkslateblue;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.boton-descarga:hover {
+  background-color: gold;
+  color: black;
+  text-decoration: underline;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Ajustes para el header en pantallas pequeñas */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header nav a {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .card {
+        width: 90%; /* Ocupar casi todo el ancho en pantallas pequeñas */
+    }
+}
+
+/* Ajustes extra para pantallas muy pequeñas (teléfonos) */
+@media (max-width: 480px) {
+    .card-description button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .card-titulo h3, 
+    .card-titulo h5 {
+        font-size: 18px;
+    }
+
+    .card-description p {
+        font-size: 16px;
+    }
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(12, 12, 128);
+    color: antiquewhite;
+    font-size: medium;
+    }
+.fab{
+        margin: 0 10px;
+        color: aliceblue;
+        font-size: 20px;
+    }
+.fab:hover{
+    color: rgb(160, 138, 92);
+    transition: all 0.2s ease-in-out;
+}
+#carrito {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  background: rgb(12, 12, 128);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+#carrito h2 {
+  margin-top: 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+#carrito ul {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#carrito li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+#vaciar-carrito {
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 8px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#vaciar-carrito:hover {
+  background: darkred;
+}
